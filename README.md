@@ -1,5 +1,7 @@
 # Codex Cartographer
 
+[![tests](https://github.com/avanish-singh/codex-cartographer/actions/workflows/tests.yml/badge.svg)](https://github.com/avanish-singh/codex-cartographer/actions/workflows/tests.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg) [![Live demo](https://img.shields.io/badge/demo-live-brightgreen.svg)](https://codex-cartographer.onrender.com)
+
 Interactive atlas of how a codebase works — line by line, in 2D and 3D.
 
 Point it at a file or folder. It parses the sources, builds a semantic dependency graph, and opens a self-contained HTML map in the browser. The left panel walks through the code with plain-English explanations; the right panel shows a live map of modules, functions, calls, and imports.
